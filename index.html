@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Sorry Keerthana ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow-x:hidden;
+  font-family:'Poppins',sans-serif;
+  background: radial-gradient(circle at top,#ffe3ec,#ff7aa2,#ff2e63);
+}
+
+/* hearts */
+.heart{
+  position:absolute;
+  width:12px;height:12px;
+  background:#ff2e63;
+  transform:rotate(45deg);
+  animation:float 7s linear infinite;
+  opacity:0.6;
+}
+.heart:before,.heart:after{
+  content:'';
+  position:absolute;
+  width:12px;height:12px;
+  background:#ff2e63;
+  border-radius:50%;
+}
+.heart:before{top:-6px;left:0;}
+.heart:after{left:-6px;top:0;}
+
+@keyframes float{
+  0%{transform:translateY(100vh) rotate(45deg);opacity:0;}
+  30%{opacity:0.7;}
+  100%{transform:translateY(-10vh) rotate(45deg);opacity:0;}
+}
+
+/* BOOK */
+.book{
+  width:95%;
+  max-width:760px;
+  perspective:2000px;
+  position:relative;
+}
+
+.page{
+  position:absolute;
+  width:100%;
+  min-height:420px;
+  max-height:90vh;
+  background:linear-gradient(145deg,#fff,#fff7f9);
+  border-radius:18px;
+  padding:25px;
+  box-shadow:
+    0 0 0 3px #ff2e63,
+    0 0 0 7px #ff7aa2,
+    0 0 0 11px #ffb3c6,
+    0 25px 60px rgba(0,0,0,0.25);
+  transform-origin:left;
+  transition:1s;
+  overflow:auto;
+}
+
+.p1{z-index:4;}
+.p2{z-index:3;}
+.p3{z-index:2;}
+.p4{z-index:1;}
+
+.flipped{
+  transform:rotateY(-180deg);
+  z-index:0 !important;
+}
+
+h1{
+  font-family:'Dancing Script',cursive;
+  font-size:34px;
+  color:#d6336c;
+  text-align:center;
+}
+
+p{
+  margin-top:10px;
+  font-size:13px;
+  line-height:1.8;
+  color:#444;
+}
+
+.buttons{
+  margin-top:15px;
+  display:flex;
+  justify-content:space-between;
+}
+
+button{
+  padding:10px 14px;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+  font-weight:bold;
+  font-size:13px;
+}
+
+.yes{background:#ff2e63;color:white;}
+.no{background:#777;color:white;}
+
+.final{
+  display:none;
+  position:absolute;
+  width:100%;
+  height:100%;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:radial-gradient(circle,#fff,#ffd1dc);
+}
+
+.glowName{
+  font-size:45px;
+  font-family:'Dancing Script',cursive;
+  color:#ff2e63;
+  text-shadow:0 0 20px #ff2e63;
+}
+
+.ring{font-size:55px;}
+
+#finalYes,#finalNo{
+  position:absolute;
+  padding:10px 18px;
+  border:none;
+  border-radius:25px;
+  cursor:pointer;
+}
+
+#finalYes{background:#ff2e63;color:white;top:60%;left:40%;}
+#finalNo{background:#777;color:white;top:60%;left:55%;}
+</style>
+</head>
+
+<body>
+
+<div class="book">
+
+<!-- PAGE 1 -->
+<div class="page p1">
+<h1>Sorry Keerthana ❤️</h1>
+
+<p>
+I am truly and deeply sorry for all the times I may have caused you even the slightest emotional discomfort, stress, confusion, or overthinking. I realize now that sometimes even caring too much can become overwhelming when not expressed in the right way. I never wanted to make you feel pressured or emotionally burdened in any situation.
+</p>
+
+<p>
+You mean a lot more to me than words can describe. Your happiness, your peace, and your mental comfort are things I value deeply. I should have been more patient, more understanding, and more careful with my words and actions instead of letting my emotions or thoughts affect you.
+</p>
+
+<p>
+If I ever made you feel uncomfortable, misunderstood your space, or disturbed your peace, I sincerely apologize from my heart. I will always try to improve myself and never repeat the same mistakes again.
+</p>
+
+<div class="buttons">
+<button class="yes" onclick="flip(1)">Next ➜</button>
+</div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page p2">
+<h1>My Feelings 💌</h1>
+
+<p>
+Keerthana, my feelings for you are very deep, real, and emotionally connected. Sometimes I struggle to express them properly, and that leads to overthinking, unnecessary thoughts, and emotional confusion. I now understand that love should always feel light, peaceful, and comforting instead of stressful or confusing.
+</p>
+
+<p>
+I never want you to feel controlled, restricted, or pressured in any way. You are completely free to be yourself, to make your own decisions, and to live your life in your own way. I respect your individuality, your space, and your emotions more than anything else.
+</p>
+
+<p>
+If my emotions ever became too heavy for you, I am truly sorry. I am learning every day to become more emotionally balanced, more mature, and more understanding so that I can handle my feelings in a healthier and better way for both of us.
+</p>
+
+<div class="buttons">
+<button class="no" onclick="back(1)">⬅ Back</button>
+<button class="yes" onclick="flip(2)">Next ➜</button>
+</div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page p3">
+<h1>Promises 🌹</h1>
+
+<p>
+I promise to work on myself seriously and continuously. I will reduce overthinking, avoid unnecessary assumptions, and try to stay calm even in situations where I feel emotionally unstable. I want to become a better, more peaceful version of myself for you and for my own growth.
+</p>
+
+<p>
+I will always respect your personal space, your silence, your time, and your emotions without questioning or creating pressure. I understand now that real love is built on trust, patience, understanding, and emotional balance between two people.
+</p>
+
+<p>
+I also promise to communicate more clearly, listen more carefully, and respond more calmly instead of reacting emotionally. My goal is to always bring comfort, respect, and positivity into your life instead of confusion or stress.
+</p>
+
+<div class="buttons">
+<button class="no" onclick="back(2)">⬅ Back</button>
+<button class="yes" onclick="flip(3)">Final ➜</button>
+</div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page p4">
+<h1>Final Words ❤️</h1>
+
+<p>
+No matter what happens between us in the future, you will always remain an important part of my life and my heart. I deeply regret any pain, confusion, or emotional pressure I may have caused you. I never intended to hurt you in any way, and I sincerely wish I had handled things more carefully.
+</p>
+
+<p>
+My only wish is your happiness, peace of mind, and emotional well-being. If I made mistakes, I hope you can forgive me and understand that my intentions were always pure and caring, even if my actions were not always right.
+</p>
+
+<p>
+Thank you for being part of my life, Keerthana. I will always respect you, care for you, and wish the very best for you in every step of your journey.
+</p>
+
+<div class="buttons">
+<button class="no" onclick="back(3)">⬅ Back</button>
+<button class="yes" onclick="openFinal()">💍 End</button>
+</div>
+</div>
+
+</div>
+
+<!-- FINAL -->
+<div class="final" id="final">
+<div class="ring">💍</div>
+<div class="glowName">Keerthana</div>
+
+<p>Will you forgive me? ❤️</p>
+
+<button id="finalYes" onclick="yes()">Yes ❤️</button>
+<button id="finalNo" onclick="no()">No 💔</button>
+
+<div id="result" style="margin-top:120px;"></div>
+</div>
+
+<script>
+
+function flip(i){
+document.querySelectorAll(".page")[i-1].classList.add("flipped");
+}
+
+function back(i){
+document.querySelectorAll(".page")[i-1].classList.remove("flipped");
+}
+
+function openFinal(){
+document.querySelector(".book").style.display="none";
+document.getElementById("final").style.display="flex";
+}
+
+function yes(){
+document.getElementById("result").innerHTML =
+"❤️ She said YES! Thank you Keerthana 💍✨";
+}
+
+function no(){
+document.getElementById("result").innerHTML =
+"I understand 💔 I respect your decision.";
+}
+
+const finalNo = document.getElementById("finalNo");
+
+finalNo.addEventListener("mouseover", () => {
+  const x = Math.random() * (window.innerWidth - 120);
+  const y = Math.random() * (window.innerHeight - 120);
+
+  finalNo.style.left = x + "px";
+  finalNo.style.top = y + "px";
+});
+
+finalNo.addEventListener("touchstart", () => {
+  const x = Math.random() * (window.innerWidth - 120);
+  const y = Math.random() * (window.innerHeight - 120);
+
+  finalNo.style.left = x + "px";
+  finalNo.style.top = y + "px";
+});
+
+</script>
+
+</body>
+</html>
